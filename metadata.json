@@ -1,0 +1,6 @@
+{
+  "name": "SDI Care Digital Platform",
+  "description": "Prototipe PWA mobile-first untuk pendampingan diabetes 120 hari, asesmen ekonomi transparan, verifikasi subsidi dua tahap, donasi alumni sukarela, dan pelaporan CSR anonim.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

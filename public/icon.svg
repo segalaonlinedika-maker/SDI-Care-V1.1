@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0B2755"/>
+  <circle cx="256" cy="256" r="184" fill="#FFFFFF"/>
+  <path d="M294 128C326 128 354 148 360 184C324 186 296 164 294 128Z" fill="#117A2B"/>
+  <path d="M262 146C284 146 302 162 304 186C280 186 262 170 262 146Z" fill="#65B91C"/>
+  <text x="118" y="294" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="112" fill="#0B2755" letter-spacing="-4">SDI</text>
+  <path d="M126 322C206 308 308 308 386 322C340 338 228 342 126 322Z" fill="#C81E25"/>
+  <rect x="136" y="362" width="80" height="16" rx="8" fill="#0070F3"/>
+  <rect x="216" y="362" width="80" height="16" rx="8" fill="#117A2B"/>
+  <rect x="296" y="362" width="80" height="16" rx="8" fill="#C81E25"/>
+</svg>
